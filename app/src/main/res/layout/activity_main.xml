@@ -5,15 +5,37 @@
     android:id="@+id/main"
     android:orientation="vertical"
     android:layout_width="match_parent"
+    android:background="@color/blackishGray"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <GridView
-        android:id="@+id/gridView"
+    <ImageView
         android:layout_width="match_parent"
-        android:numColumns="3"
-        android:layout_height="match_parent"
+        android:layout_height="400dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/popcorn"
         />
 
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/bienvenida"
+        android:textColor="@color/whiteishGray"
+        android:textSize="19sp"
+        android:layout_marginLeft="20sp"
+        android:layout_marginRight="20sp"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="40dp"
+    />
+
+    <Button
+        android:id="@+id/buttonInit"
+        android:layout_width="237dp"
+        android:layout_height="39dp"
+        android:background="@drawable/round_button"
+        android:textSize="19sp"
+        android:layout_gravity="center"
+        android:text="@string/btnInicio"
+        />
 
 </LinearLayout>

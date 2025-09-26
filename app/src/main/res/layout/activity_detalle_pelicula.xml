@@ -6,6 +6,7 @@
     android:layout_width="match_parent"
     android:orientation="vertical"
     android:layout_height="match_parent"
+    android:background="@color/blackishGray"
     tools:context=".DetallePelicula">
 
     <LinearLayout
@@ -19,25 +20,70 @@
             android:id="@+id/iv_pelicula_imagen"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
+            android:adjustViewBounds="true"
             android:layout_gravity="center"
-            android:src="@drawable/bones"/>
-
-        <TextView
-            android:id="@+id/tv_nombre_pelicula"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="BONES"
-            android:textSize="20sp"
-            android:textStyle="bold"
-            android:gravity="center"/>
-
-        <TextView
-            android:id="@+id/tv_pelicula_desc"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Película de acción"
-            android:textSize="20sp"
             />
 
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/tv_nombre_pelicula"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BONES"
+                android:textColor="@color/yellow"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.05"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="8dp" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="2dp"
+                android:layout_weight="1"
+                android:background="@color/yellow"
+                android:layout_gravity="center_vertical" />
+
+        </LinearLayout>
+
     </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_pelicula_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/whiteishGray"
+        android:text="Película de acción"
+        android:textSize="21sp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="8dp"
+        />
+
+    <Button
+        android:id="@+id/buyTickets"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textColor="@color/black"
+        android:background="@drawable/round_button"
+        android:paddingHorizontal="@dimen/PaddingButton"
+        android:text="@string/buyTickets"
+        />
+
+    <TextView
+        android:id="@+id/seatsLeft"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/Gray"
+        android:textAlignment="center"
+        android:textStyle="italic"
+        android:layout_marginTop="7dp"
+        />
 </LinearLayout>

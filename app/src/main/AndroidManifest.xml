@@ -12,6 +12,18 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.PopCornFactory_RodriguezJose">
         <activity
+            android:name=".ResumenCompra"
+            android:exported="false" />
+        <activity
+            android:name=".SeatsSelection"
+            android:exported="false" />
+        <activity
+            android:name=".MenuCategoria"
+            android:exported="false" />
+        <activity
+            android:name=".DetalleSerie"
+            android:exported="false" />
+        <activity
             android:name=".DetallePelicula"
             android:exported="false" />
         <activity
